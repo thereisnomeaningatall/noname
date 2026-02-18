@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Тренировки",
+    "slug": "workout-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.workout.tracker"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#111111"
+      },
+      "package": "com.workout.tracker"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "Тренировки"
+    },
+    "platforms": ["ios", "android", "web"]
+  }
+}
